@@ -1,0 +1,13 @@
+{
+  "tailcat.share": "Mit Tailcat teilen",
+  "tailcat.join": "Mit Tailcat verbinden",
+  "tailcat.invitation": "Tailcat-Einladung",
+  "tailcat.copy": "Einladung kopieren",
+  "tailcat.stop": "Tailcat beenden",
+  "tailcat.hint.share": "Freigabe starten und die Einladung an Freunde senden.",
+  "tailcat.hint.join": "Hier die mcl1_-Einladung deines Freundes einfügen.",
+  "tailcat.status.starting": "Tailcat wird gestartet...",
+  "tailcat.status.sharing": "Freigabe aktiv, bis du Tailcat oder diese Welt verlässt.",
+  "tailcat.status.connecting": "Verbindung zur geteilten Welt wird hergestellt...",
+  "tailcat.status.copied": "Einladung kopiert. Halte sie geheim."
+}

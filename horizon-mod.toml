@@ -1,0 +1,21 @@
+id = "tailcat_for_horizon"
+name = "Tailcat for Horizon"
+version = "0.1.1"
+description = "Share a local world through Tailcat, or join with an mcl1 invitation."
+authors = ["Potato_of_Doom"]
+license = "BSD-3-Clause"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+
+[[native.mixin]]
+id = "tailcat_frame"
+target = "horizon_client::game::Game<'_>::render_frame"
+kind = "HEAD"
+helper = "src/mixins/frame.rs"
+bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]

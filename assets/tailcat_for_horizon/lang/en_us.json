@@ -1,0 +1,13 @@
+{
+  "tailcat.share": "Share with Tailcat",
+  "tailcat.join": "Connect with Tailcat",
+  "tailcat.invitation": "Tailcat invitation",
+  "tailcat.copy": "Copy invitation",
+  "tailcat.stop": "Stop Tailcat",
+  "tailcat.hint.share": "Start sharing, then send the invitation to your friend.",
+  "tailcat.hint.join": "Paste your friend's mcl1_ invitation below.",
+  "tailcat.status.starting": "Starting Tailcat...",
+  "tailcat.status.sharing": "Sharing until you stop Tailcat or leave this world.",
+  "tailcat.status.connecting": "Connecting to the shared world...",
+  "tailcat.status.copied": "Invitation copied. Keep it private."
+}
